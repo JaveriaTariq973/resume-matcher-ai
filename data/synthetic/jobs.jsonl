@@ -1,0 +1,60 @@
+{"job_id": "J001", "title": "ML Engineer", "required_skills": ["Docker", "SQL"], "preferred_skills": ["Machine Learning", "AWS"], "created_at": "2026-04-17T03:09:02"}
+{"job_id": "J002", "title": "Frontend Developer", "required_skills": ["JavaScript", "Git"], "preferred_skills": ["React"], "created_at": "2026-04-16T03:47:00"}
+{"job_id": "J003", "title": "ML Engineer", "required_skills": ["SQL", "Python"], "preferred_skills": ["AWS", "Machine Learning"], "created_at": "2026-02-09T20:16:30"}
+{"job_id": "J004", "title": "Java Developer", "required_skills": ["Docker", "AWS"], "preferred_skills": ["Java"], "created_at": "2026-05-19T04:32:27"}
+{"job_id": "J005", "title": "ML Engineer", "required_skills": ["Python", "Machine Learning"], "preferred_skills": ["AWS", "Docker"], "created_at": "2026-05-26T05:27:49"}
+{"job_id": "J006", "title": "Backend Developer", "required_skills": ["FastAPI", "Node.js"], "preferred_skills": ["Python", "Git"], "created_at": "2026-03-26T11:10:01"}
+{"job_id": "J007", "title": "Frontend Developer", "required_skills": ["HTML/CSS", "Node.js"], "preferred_skills": ["React", "Git"], "created_at": "2026-03-03T18:15:23"}
+{"job_id": "J008", "title": "Data Analyst", "required_skills": ["Excel", "SQL", "PostgreSQL"], "preferred_skills": ["Python"], "created_at": "2026-01-31T04:15:56"}
+{"job_id": "J009", "title": "Backend Developer", "required_skills": ["PostgreSQL", "Git"], "preferred_skills": ["FastAPI", "Python"], "created_at": "2026-04-15T01:35:21"}
+{"job_id": "J010", "title": "ML Engineer", "required_skills": ["Docker", "SQL"], "preferred_skills": ["AWS", "Python"], "created_at": "2026-01-18T13:23:30"}
+{"job_id": "J011", "title": "Frontend Developer", "required_skills": ["Node.js", "JavaScript", "Git"], "preferred_skills": ["React", "HTML/CSS"], "created_at": "2026-05-19T02:14:01"}
+{"job_id": "J012", "title": "Frontend Developer", "required_skills": ["Git", "JavaScript", "HTML/CSS"], "preferred_skills": ["Node.js", "React"], "created_at": "2026-01-07T00:51:10"}
+{"job_id": "J013", "title": "Data Analyst", "required_skills": ["Machine Learning", "Excel", "SQL"], "preferred_skills": ["Python", "PostgreSQL"], "created_at": "2026-01-24T14:00:47"}
+{"job_id": "J014", "title": "Backend Developer", "required_skills": ["Git", "Node.js"], "preferred_skills": ["SQL"], "created_at": "2026-03-19T18:50:47"}
+{"job_id": "J015", "title": "ML Engineer", "required_skills": ["AWS", "FastAPI"], "preferred_skills": ["Python", "Docker"], "created_at": "2026-01-13T12:27:41"}
+{"job_id": "J016", "title": "Frontend Developer", "required_skills": ["React", "JavaScript", "Node.js"], "preferred_skills": ["HTML/CSS"], "created_at": "2026-03-31T12:23:31"}
+{"job_id": "J017", "title": "Backend Developer", "required_skills": ["FastAPI", "PostgreSQL"], "preferred_skills": ["Docker", "Python"], "created_at": "2026-03-16T07:38:54"}
+{"job_id": "J018", "title": "Data Analyst", "required_skills": ["Python", "Excel"], "preferred_skills": ["PostgreSQL"], "created_at": "2026-02-24T08:13:00"}
+{"job_id": "J019", "title": "Data Analyst", "required_skills": ["SQL", "Excel"], "preferred_skills": ["PostgreSQL", "Machine Learning"], "created_at": "2026-04-17T22:23:42"}
+{"job_id": "J020", "title": "Data Analyst", "required_skills": ["SQL", "Python"], "preferred_skills": ["Excel", "PostgreSQL"], "created_at": "2026-02-08T17:32:26"}
+{"job_id": "J021", "title": "Java Developer", "required_skills": ["AWS", "Java"], "preferred_skills": ["Docker", "Git"], "created_at": "2026-04-04T03:29:29"}
+{"job_id": "J022", "title": "Java Developer", "required_skills": ["Git", "AWS", "SQL"], "preferred_skills": ["Java", "Docker"], "created_at": "2026-03-03T22:04:37"}
+{"job_id": "J023", "title": "Java Developer", "required_skills": ["Java", "Git"], "preferred_skills": ["Docker"], "created_at": "2026-04-13T19:19:59"}
+{"job_id": "J024", "title": "ML Engineer", "required_skills": ["Machine Learning", "Python"], "preferred_skills": ["Docker"], "created_at": "2026-02-21T18:06:21"}
+{"job_id": "J025", "title": "Java Developer", "required_skills": ["SQL", "Docker"], "preferred_skills": ["Java", "AWS"], "created_at": "2026-02-15T22:24:29"}
+{"job_id": "J026", "title": "Java Developer", "required_skills": ["Git", "Java", "AWS"], "preferred_skills": ["SQL", "Docker"], "created_at": "2026-04-06T13:56:34"}
+{"job_id": "J027", "title": "Java Developer", "required_skills": ["SQL", "Docker", "Java"], "preferred_skills": ["Git"], "created_at": "2026-02-15T04:06:12"}
+{"job_id": "J028", "title": "Java Developer", "required_skills": ["Java", "Docker"], "preferred_skills": ["Git"], "created_at": "2026-04-30T06:04:31"}
+{"job_id": "J029", "title": "Frontend Developer", "required_skills": ["HTML/CSS", "React"], "preferred_skills": ["JavaScript", "Node.js"], "created_at": "2026-01-29T16:23:16"}
+{"job_id": "J030", "title": "Java Developer", "required_skills": ["Java", "Git"], "preferred_skills": ["Docker"], "created_at": "2026-05-17T19:23:06"}
+{"job_id": "J031", "title": "Data Analyst", "required_skills": ["Python", "Machine Learning"], "preferred_skills": ["SQL", "PostgreSQL"], "created_at": "2026-05-23T05:00:28"}
+{"job_id": "J032", "title": "Data Analyst", "required_skills": ["Python", "Excel", "Machine Learning"], "preferred_skills": ["SQL", "PostgreSQL"], "created_at": "2026-03-15T11:23:51"}
+{"job_id": "J033", "title": "ML Engineer", "required_skills": ["Machine Learning", "FastAPI", "Python"], "preferred_skills": ["AWS", "SQL"], "created_at": "2026-02-05T08:33:44"}
+{"job_id": "J034", "title": "Java Developer", "required_skills": ["AWS", "SQL", "Git"], "preferred_skills": ["Docker"], "created_at": "2026-01-28T07:26:44"}
+{"job_id": "J035", "title": "ML Engineer", "required_skills": ["Machine Learning", "SQL"], "preferred_skills": ["Docker", "AWS"], "created_at": "2026-01-18T05:29:35"}
+{"job_id": "J036", "title": "ML Engineer", "required_skills": ["Python", "SQL", "Machine Learning"], "preferred_skills": ["FastAPI"], "created_at": "2026-01-14T03:56:47"}
+{"job_id": "J037", "title": "ML Engineer", "required_skills": ["Python", "FastAPI", "AWS"], "preferred_skills": ["SQL", "Docker"], "created_at": "2026-02-02T07:11:35"}
+{"job_id": "J038", "title": "Data Analyst", "required_skills": ["PostgreSQL", "Python", "Machine Learning"], "preferred_skills": ["SQL", "Excel"], "created_at": "2026-04-23T05:56:01"}
+{"job_id": "J039", "title": "Frontend Developer", "required_skills": ["Git", "JavaScript"], "preferred_skills": ["HTML/CSS"], "created_at": "2026-01-04T21:34:12"}
+{"job_id": "J040", "title": "ML Engineer", "required_skills": ["Python", "FastAPI", "SQL"], "preferred_skills": ["Docker"], "created_at": "2026-02-01T05:52:09"}
+{"job_id": "J041", "title": "Backend Developer", "required_skills": ["SQL", "FastAPI"], "preferred_skills": ["Python", "Docker"], "created_at": "2026-05-07T22:09:38"}
+{"job_id": "J042", "title": "Frontend Developer", "required_skills": ["React", "JavaScript", "Git"], "preferred_skills": ["HTML/CSS", "Node.js"], "created_at": "2026-03-21T11:22:56"}
+{"job_id": "J043", "title": "Java Developer", "required_skills": ["Git", "AWS", "Java"], "preferred_skills": ["SQL"], "created_at": "2026-03-18T07:03:25"}
+{"job_id": "J044", "title": "Java Developer", "required_skills": ["SQL", "Java", "AWS"], "preferred_skills": ["Docker"], "created_at": "2026-01-18T00:22:39"}
+{"job_id": "J045", "title": "ML Engineer", "required_skills": ["Machine Learning", "Python", "AWS"], "preferred_skills": ["SQL"], "created_at": "2026-05-04T22:11:02"}
+{"job_id": "J046", "title": "ML Engineer", "required_skills": ["Docker", "Python"], "preferred_skills": ["FastAPI", "SQL"], "created_at": "2026-04-05T23:21:22"}
+{"job_id": "J047", "title": "ML Engineer", "required_skills": ["FastAPI", "AWS"], "preferred_skills": ["Machine Learning", "Docker"], "created_at": "2026-03-16T01:39:48"}
+{"job_id": "J048", "title": "ML Engineer", "required_skills": ["Docker", "Python"], "preferred_skills": ["FastAPI", "SQL"], "created_at": "2026-02-21T03:32:12"}
+{"job_id": "J049", "title": "Frontend Developer", "required_skills": ["Node.js", "JavaScript", "Git"], "preferred_skills": ["React"], "created_at": "2026-05-10T17:45:48"}
+{"job_id": "J050", "title": "ML Engineer", "required_skills": ["AWS", "Machine Learning", "Python"], "preferred_skills": ["FastAPI", "Docker"], "created_at": "2026-04-14T23:40:40"}
+{"job_id": "J051", "title": "Data Analyst", "required_skills": ["PostgreSQL", "Python"], "preferred_skills": ["Excel"], "created_at": "2026-05-19T16:54:21"}
+{"job_id": "J052", "title": "Backend Developer", "required_skills": ["Python", "PostgreSQL"], "preferred_skills": ["SQL"], "created_at": "2026-02-11T03:28:46"}
+{"job_id": "J053", "title": "Frontend Developer", "required_skills": ["JavaScript", "Git"], "preferred_skills": ["Node.js"], "created_at": "2026-03-26T13:04:46"}
+{"job_id": "J054", "title": "Frontend Developer", "required_skills": ["Node.js", "HTML/CSS"], "preferred_skills": ["Git", "JavaScript"], "created_at": "2026-01-17T21:34:38"}
+{"job_id": "J055", "title": "Data Analyst", "required_skills": ["Machine Learning", "Python", "Excel"], "preferred_skills": ["SQL", "PostgreSQL"], "created_at": "2026-01-22T20:22:32"}
+{"job_id": "J056", "title": "Data Analyst", "required_skills": ["Excel", "SQL"], "preferred_skills": ["Machine Learning"], "created_at": "2026-01-20T14:38:58"}
+{"job_id": "J057", "title": "ML Engineer", "required_skills": ["Docker", "SQL", "FastAPI"], "preferred_skills": ["AWS", "Machine Learning"], "created_at": "2026-01-08T06:36:09"}
+{"job_id": "J058", "title": "Frontend Developer", "required_skills": ["Git", "React", "HTML/CSS"], "preferred_skills": ["JavaScript", "Node.js"], "created_at": "2026-03-06T08:52:27"}
+{"job_id": "J059", "title": "Frontend Developer", "required_skills": ["Git", "HTML/CSS"], "preferred_skills": ["JavaScript", "React"], "created_at": "2026-02-28T20:20:18"}
+{"job_id": "J060", "title": "ML Engineer", "required_skills": ["Docker", "Python", "Machine Learning"], "preferred_skills": ["AWS"], "created_at": "2026-05-25T10:00:12"}
